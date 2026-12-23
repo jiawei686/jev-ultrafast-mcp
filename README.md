@@ -1,4 +1,6 @@
 # jev-ultrafast-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jiawei686-jev-ultrafast-mcp-46d7d9f7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jiawei686-jev-ultrafast-mcp-46d7d9f7)
+
 
 [![CI](https://github.com/jiawei686/jev-ultrafast-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/jiawei686/jev-ultrafast-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/jiawei686/jev-ultrafast-mcp/blob/main/LICENSE)
